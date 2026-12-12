@@ -1,7 +1,7 @@
 # main.py - القايمة الرئيسية
 from students import add_student, remove_student, add_grade
 from stats import student_average, highest_grade, lowest_grade, class_average
-from filters import passed_students, failed_students, ranked_students
+from filters import passed_students, failed_students, ranked_students, top_student
 from search import search_student, show_all
 
 MENU = """
@@ -16,6 +16,7 @@ MENU = """
 8. Failed students
 9. Ranking
 10. Search
+11. Top student
 0. Exit
 """
 
@@ -61,6 +62,8 @@ def main():
                 print(i, name, round(student_average(students, name), 1))
         elif choice == "10":
             print(search_student(students, input("Search: ")))
+        elif choice == "11":
+            print("Top student:", top_student(students))
         elif choice == "0":
             print("Bye!")
             break
