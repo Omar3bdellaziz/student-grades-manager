@@ -29,3 +29,11 @@ Omar Ahmed Abdelaziz Meterd
 
 ## License
 MIT
+
+
+## Example
+
+1. Run `python main.py`
+2. Choose 1 to add a student
+3. Choose 3 to add grades
+4. Choose 4 to see all students and their averages
